@@ -1,0 +1,216 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Demo Merchant",
+            "email": "merchant@example.com",
+            "password_hash": "$2y$12$m.RZksRPQ7KqTGqD1dPNweSGuQndIKY5trlj\/boLHzkme9O7fh7Jy",
+            "google_id": null,
+            "api_key": "fc_live_8e3ffdcee05c6eb6f5afbfd9c8a3039a",
+            "created_at": "2026-08-10 04:58:04"
+        },
+        {
+            "id": 2,
+            "name": "Google Merchant",
+            "email": "google.merchant@gmail.com",
+            "password_hash": null,
+            "google_id": "goog_d1f6e23134f7ea11266b678f047dabf5",
+            "api_key": "fc_live_1dcb7874a2998dbf1d3a912630fa0aa6",
+            "created_at": "2026-08-10 05:04:40"
+        }
+    ],
+    "api_logs": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "phone": "01711111111",
+            "status": "success",
+            "created_at": "2026-08-10 04:58:40"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "phone": "01711111111",
+            "status": "success",
+            "created_at": "2026-08-10 04:58:43"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:03:26"
+        },
+        {
+            "id": 4,
+            "user_id": 2,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:05:20"
+        },
+        {
+            "id": 5,
+            "user_id": 2,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:05:32"
+        },
+        {
+            "id": 6,
+            "user_id": 1,
+            "phone": "01711111111",
+            "status": "success",
+            "created_at": "2026-08-10 05:13:04"
+        },
+        {
+            "id": 7,
+            "user_id": 1,
+            "phone": "01711111111",
+            "status": "success",
+            "created_at": "2026-08-10 05:13:13"
+        },
+        {
+            "id": 8,
+            "user_id": 2,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:13:48"
+        },
+        {
+            "id": 9,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:14:13"
+        },
+        {
+            "id": 10,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:19:16"
+        },
+        {
+            "id": 11,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:26:23"
+        },
+        {
+            "id": 12,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:27:41"
+        },
+        {
+            "id": 13,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:28:02"
+        },
+        {
+            "id": 14,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:30:26"
+        },
+        {
+            "id": 15,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:31:33"
+        },
+        {
+            "id": 16,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:34:09"
+        },
+        {
+            "id": 17,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:34:28"
+        },
+        {
+            "id": 18,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 05:34:55"
+        },
+        {
+            "id": 19,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-10 06:08:20"
+        },
+        {
+            "id": 20,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-15 17:53:12"
+        },
+        {
+            "id": 21,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-15 17:53:34"
+        },
+        {
+            "id": 22,
+            "user_id": 1,
+            "phone": "01675541924",
+            "status": "success",
+            "created_at": "2026-08-15 17:53:58"
+        },
+        {
+            "id": 23,
+            "user_id": 1,
+            "phone": "01675541924",
+            "status": "success",
+            "created_at": "2026-08-15 17:53:58"
+        },
+        {
+            "id": 24,
+            "user_id": 1,
+            "phone": "01675541924",
+            "status": "success",
+            "created_at": "2026-08-15 18:09:55"
+        },
+        {
+            "id": 25,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-16 08:24:03"
+        },
+        {
+            "id": 26,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-16 08:24:04"
+        },
+        {
+            "id": 27,
+            "user_id": 1,
+            "phone": "01725198663",
+            "status": "success",
+            "created_at": "2026-08-16 08:24:23"
+        }
+    ],
+    "auto_id": 3,
+    "reviews": [],
+    "review_auto_id": 1
+}

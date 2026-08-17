@@ -1,0 +1,15 @@
+/vendor
+/node_modules
+/public/storage
+Homestead.yaml
+Homestead.json
+/.vagrant
+.env
+.env.testing
+.phpunit.result.cache
+/.idea
+/.vscode
+composer.phar
+storage/steadfast_session_*.json
+storage/cache/*
+!storage/cache/.gitkeep
